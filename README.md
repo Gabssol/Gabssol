@@ -25,3 +25,8 @@ Simulei o controle de qualidade de uma linha de produção. O programa valida o 
 | [Tabuada](https://github.com/Gabssol/Trabalhos-da-faculdade/tree/main/tabuada) e [divisores](https://github.com/Gabssol/Trabalhos-da-faculdade/tree/main/divisores) em Portugol | Multiplicação, resto da divisão e validação de entradas |
 
 [Ver todos os repositórios →](https://github.com/Gabssol?tab=repositories)
+
+
+## Minhas contribuições
+
+![Cobrinha azul no calendário de contribuições](https://raw.githubusercontent.com/Gabssol/Gabssol/cobrinha/cobrinha.svg)
