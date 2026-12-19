@@ -1,33 +1,27 @@
-![Banner](./capa.svg)
+![Claudio Gabriel | Programação em C e front-end](./capa.svg)
 
-## 👨‍💻 Sobre mim
+[![LinkedIn de Claudio Gabriel](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/claudiogabrielsilva/)
+[![Trabalhos da faculdade](https://img.shields.io/badge/Trabalhos_da_faculdade-163656?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Gabssol/Trabalhos-da-faculdade)
 
-Olá! Sou Claudio Gabriel, estudante de Computação na Universidade Federal de Mato Grosso (UFMT).
+Sou o Gabriel, técnico em Informática e estudante de Computação na **UFMT**, em Cuiabá. Busco estágio em TI e tenho interesse em desenvolvimento de software e bancos de dados.
 
-Tenho interesse em desenvolvimento de software, banco de dados e tecnologia. Atualmente, busco aprimorar meus conhecimentos e conquistar uma oportunidade profissional na área de TI.
+## Tecnologias que estudo
 
-- 🎓 Graduando na UFMT
-- 📍 Cuiabá, MT – Brasil
-- 💻 Interesse em desenvolvimento de software
-- 🚀 Em busca de oportunidades de estágio em TI
+![Python](https://img.shields.io/badge/Python-183453?style=for-the-badge&logo=python&logoColor=FFD54A)
+![C](https://img.shields.io/badge/C-183453?style=for-the-badge&logo=c&logoColor=9DCFFF)
+![Java](https://img.shields.io/badge/Java-183453?style=for-the-badge&logo=openjdk&logoColor=FFAD77)
+![SQL](https://img.shields.io/badge/SQL-183453?style=for-the-badge&logo=sqlite&logoColor=81D4FA)
 
-## 🛠️ Tecnologias e conhecimentos
+## Projetos
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,java" />
-  <img src="https://img.shields.io/badge/SQL-007ACC?style=for-the-badge&logo=databricks&logoColor=white" height="48"/>
-</p>
+### [Balança de esteira industrial em C](https://github.com/Gabssol/Trabalhos-da-faculdade/tree/main/balanca-esteira)
 
-## 📂 Projetos
+Simulei o controle de qualidade de uma linha de produção. O programa valida o peso de cada peça e gera um relatório do turno. Testei os limites de aprovação com peças de 489, 490, 500, 510 e 511 g. As três do meio passaram na inspeção.
 
-| Projeto | Tecnologia | Descrição |
-|---|---|---|
-| Balança Industrial | C | Simulação de controle de qualidade industrial |
+| Outros trabalhos | O que pratiquei |
+| --- | --- |
+| [Calculadoras em Java](https://github.com/Gabssol/Trabalhos-da-faculdade/tree/main/java/calculadoras) | Interfaces com Swing, operações aritméticas e tratamento de erros |
+| [7 exercícios em Java](https://github.com/Gabssol/Trabalhos-da-faculdade/tree/main/java/lista-1) | Entrada de dados, condicionais e laços de repetição |
+| [Tabuada](https://github.com/Gabssol/Trabalhos-da-faculdade/tree/main/tabuada) e [divisores](https://github.com/Gabssol/Trabalhos-da-faculdade/tree/main/divisores) em Portugol | Multiplicação, resto da divisão e validação de entradas |
 
-[📚 Trabalhos acadêmicos](https://github.com/Gabssol/Trabalhos-da-faculdade)
-
-## 📊 Estatísticas
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Gabssol&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Gabssol&layout=compact&theme=github_dark&hide_border=true&locale=pt-br)
+[Ver todos os repositórios →](https://github.com/Gabssol?tab=repositories)
