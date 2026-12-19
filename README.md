@@ -20,8 +20,8 @@ Simulei o controle de qualidade de uma linha de produção. O programa valida o 
 
 | Outros trabalhos | O que pratiquei |
 | --- | --- |
-| [Calculadoras em Java](https://github.com/Gabssol/Trabalhos-da-faculdade/tree/main/java/calculadoras) | Interfaces com Swing, operações aritméticas e tratamento de erros |
-| [7 exercícios em Java](https://github.com/Gabssol/Trabalhos-da-faculdade/tree/main/java/lista-1) | Entrada de dados, condicionais e laços de repetição |
+| [Calculadoras em Java](https://github.com/Gabssol/Trabalhos-da-faculdade/tree/main/calculadoras) | Interfaces com Swing, operações aritméticas e tratamento de erros |
+| [7 exercícios em Java](https://github.com/Gabssol/Trabalhos-da-faculdade/tree/main/lista-1) | Entrada de dados, condicionais e laços de repetição |
 | [Tabuada](https://github.com/Gabssol/Trabalhos-da-faculdade/tree/main/tabuada) e [divisores](https://github.com/Gabssol/Trabalhos-da-faculdade/tree/main/divisores) em Portugol | Multiplicação, resto da divisão e validação de entradas |
 
 [Ver todos os repositórios →](https://github.com/Gabssol?tab=repositories)
