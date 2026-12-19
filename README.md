@@ -1,17 +1,33 @@
-![Claudio Gabriel — Programação em C e front-end](./capa.svg)
+![Banner](./capa.svg)
 
-Sou o Gabriel, estudante da **UFMT**. Estudo programação em C e tenho interesse em desenvolvimento front-end. Busco uma oportunidade de estágio em TI.
+## 👨‍💻 Sobre mim
 
-## Balança de esteira industrial
+Olá! Sou Claudio Gabriel, estudante de Computação na Universidade Federal de Mato Grosso (UFMT).
 
-Desenvolvi em C uma simulação de controle de qualidade. O programa valida os pesos informados, classifica cada peça e gera um relatório do turno.
+Tenho interesse em desenvolvimento de software, banco de dados e tecnologia. Atualmente, busco aprimorar meus conhecimentos e conquistar uma oportunidade profissional na área de TI.
 
-**Exemplo de um turno** com cinco peças
+- 🎓 Graduando na UFMT
+- 📍 Cuiabá, MT – Brasil
+- 💻 Interesse em desenvolvimento de software
+- 🚀 Em busca de oportunidades de estágio em TI
 
-| Abaixo do peso | Aprovadas | Acima do peso |
-| :--- | :--- | :--- |
-| 489 g | 490 g · 500 g · 510 g | 511 g |
+## 🛠️ Tecnologias e conhecimentos
 
-Nesse exemplo, **3 de 5 peças passam na inspeção (60%)**. Usei os valores de 490 g e 510 g para testar se o programa aceita os dois limites da faixa.
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,c,java" />
+  <img src="https://img.shields.io/badge/SQL-007ACC?style=for-the-badge&logo=databricks&logoColor=white" height="48"/>
+</p>
 
-[Ver meus repositórios →](https://github.com/Gabssol?tab=repositories)
+## 📂 Projetos
+
+| Projeto | Tecnologia | Descrição |
+|---|---|---|
+| Balança Industrial | C | Simulação de controle de qualidade industrial |
+
+[📚 Trabalhos acadêmicos](https://github.com/Gabssol/Trabalhos-da-faculdade)
+
+## 📊 Estatísticas
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Gabssol&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Gabssol&layout=compact&theme=github_dark&hide_border=true&locale=pt-br)
