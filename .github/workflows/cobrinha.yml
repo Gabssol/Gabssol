@@ -1,0 +1,59 @@
+name: Cobrinha azul
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/cobrinha.yml']
+  schedule:
+    - cron: '23 10 * * *'
+
+permissions:
+  contents: write
+
+concurrency: cobrinha-azul
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Gerar animação das contribuições
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/cobrinha.svg?color_snake=#00CFFF&color_dots=#182B43,#174D84,#176DC3,#389AFE,#9AD8FF
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Publicar o SVG e conectar o README
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test -s dist/cobrinha.svg
+          grep -q '<svg' dist/cobrinha.svg
+          gh auth setup-git
+          git clone --quiet --branch main "https://github.com/${GITHUB_REPOSITORY}.git" perfil
+          cd perfil
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if git show-ref --verify --quiet refs/remotes/origin/cobrinha; then
+            git switch -c cobrinha origin/cobrinha
+          else
+            git switch --orphan cobrinha
+          fi
+          cp ../dist/cobrinha.svg .
+          git add cobrinha.svg
+          if ! git diff --cached --quiet; then
+            git commit -m 'Atualiza animação de contribuições'
+            git push origin cobrinha
+          fi
+          git switch main
+          if [[ "$GITHUB_EVENT_NAME" != schedule ]] && ! grep -q 'cobrinha.svg' README.md; then
+            test -s README.md
+            printf '\n\n## Minhas contribuições\n\n![Cobrinha azul no calendário de contribuições](https://raw.githubusercontent.com/%s/cobrinha/cobrinha.svg)\n' "$GITHUB_REPOSITORY" >> README.md
+            git add README.md
+            git commit -m 'Adiciona cobrinha azul ao perfil'
+            git push origin main
+          fi
